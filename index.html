@@ -11,7 +11,7 @@
   <script>
     try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="wrap top">
@@ -35,7 +35,7 @@
         <h1>I build data pipelines and AI agents.</h1>
         <p class="lead">I'm Hanif. I turn raw tables into models, automations and reports that people can act on.</p>
         <p class="actions">
-          <a class="btn solid" href="mailto:darmawanhanif.hd@gmail.com">Email me</a>
+          <a class="btn solid" href="#contact">Message me</a>
           <a class="btn" href="https://drive.google.com/file/d/1fYSNqkTcMEXvJPefpP1bNLJ6dZR4VXub/view" target="_blank" rel="noopener">View CV</a>
         </p>
       </div>
@@ -74,9 +74,26 @@
         <p>I'm an Informatics Engineering graduate from Brawijaya University. I now work in data, AI and automation.</p>
       </div>
     </section>
+
+    <section class="wrap contact" id="contact">
+      <div>
+        <h2>Contact</h2>
+        <p>Send me a message and I'll reply by email.</p>
+      </div>
+      <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="85deb008-8c62-4432-967a-3696b3f3b0ca">
+        <input type="hidden" name="subject" value="New message from your portfolio">
+        <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Name <input type="text" name="name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="send" type="submit">Send message</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
   </main>
 
-  <footer class="wrap" id="contact">
+  <footer class="wrap">
     <p>&copy; 2027 Hanif Darmawan</p>
     <p class="links">
       <a href="mailto:darmawanhanif.hd@gmail.com">Email</a>
@@ -123,6 +140,25 @@
         bar.classList.toggle("away", y > last && y > bar.offsetHeight);
         last = y;
       }, { passive: true });
+    })();
+  </script>
+  <script>
+    (function () {
+      var form = document.getElementById("contact-form"), status = form.querySelector(".status"), button = form.querySelector(".send");
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        button.disabled = true; button.textContent = "Sending...";
+        status.textContent = "";
+        fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+          .then(function (res) { return res.json(); })
+          .then(function (data) {
+            if (!data.success) throw new Error();
+            form.reset();
+            status.textContent = "Message sent. Thank you!";
+          })
+          .catch(function () { status.textContent = "Your message wasn't sent. Please email darmawanhanif.hd@gmail.com instead."; })
+          .then(function () { button.disabled = false; button.textContent = "Send message"; });
+      });
     })();
   </script>
 </body>

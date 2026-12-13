@@ -126,3 +126,20 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .top.away:not(:focus-within) { transform: translateY(-110%); }
 #skills, #about { scroll-margin-top: 1rem; }
 @media (prefers-reduced-motion: reduce) { .top { transition: none; } }
+
+/* contact form */
+.contact { padding-bottom: 4rem; display: grid; gap: 1rem; }
+.contact h2 { margin-bottom: .5rem; }
+.contact p { color: var(--soft); }
+.contact form { display: grid; gap: 1rem; max-width: 34rem; }
+.contact label { display: grid; gap: .35rem; font-weight: 600; font-size: .95rem; }
+.contact input, .contact textarea { width: 100%; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: .6rem; padding: .7rem .85rem; }
+.contact textarea { resize: vertical; }
+.contact input:focus-visible, .contact textarea:focus-visible, .send:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.contact .trap { display: none; }
+.send { justify-self: start; font: 600 1rem Body, system-ui, sans-serif; padding: .8rem 1.5rem; border: 0; border-radius: .6rem; background: var(--ink); color: var(--paper); cursor: pointer; }
+.send:hover { background: var(--teal); }
+.send:disabled { opacity: .6; cursor: wait; }
+.status:empty { display: none; }
+#contact { scroll-margin-top: 1rem; }
+@media (min-width: 48rem) { .contact { grid-template-columns: 1fr 2fr; } }
