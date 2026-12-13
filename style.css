@@ -115,3 +115,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
   nav { font-size: .9rem; }
   nav a { padding-inline: .3rem; }
 }
+
+/* theme change: circle from the button, cross-fade where unsupported */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+:root.fading, :root.fading * { transition: background-color .5s, color .5s, border-color .5s !important; }
