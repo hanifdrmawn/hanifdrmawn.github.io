@@ -2,13 +2,27 @@
 @font-face { font-family: Body; src: url(assets/body.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 
 :root {
+  color-scheme: dark;
+  --paper: #0e1b1e;
+  --card: #16292d;
+  --ink: #e8f1f0;
+  --soft: #a3bbbe;
+  --teal: #5cc4bd;
+  --sun: #f2b544;
+  --line: #2c474c;
+  --canvas: #112226;
+  --dot: #2c474c;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
   --paper: #f3f7f6;
   --card: #ffffff;
   --ink: #10292d;
   --soft: #48636a;
   --teal: #11716d;
-  --sun: #f2b544;
   --line: #c9d8d7;
+  --canvas: #e6efee;
+  --dot: #b5cac8;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,13 +46,13 @@ h1 { font-size: clamp(2.5rem, 11vw, 4.5rem); font-weight: 750; letter-spacing: -
 .lead { margin-top: 1.25rem; max-width: 32rem; color: var(--soft); font-size: 1.15rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
 .btn { flex: 1 1 9rem; max-width: 12rem; text-align: center; padding: .8rem 1.25rem; border: 2px solid var(--ink); border-radius: .6rem; text-decoration: none; font-weight: 600; }
-.btn.solid { background: var(--ink); color: #fff; }
-.btn:hover { background: var(--teal); border-color: var(--teal); color: #fff; }
-.photo { justify-self: center; width: min(100%, 20rem); background: var(--teal); border-radius: 10rem 10rem 1rem 1rem; overflow: hidden; }
+.btn.solid { background: var(--ink); color: var(--paper); }
+.btn:hover { background: var(--teal); border-color: var(--teal); color: var(--paper); }
+.photo { justify-self: center; width: min(100%, 20rem); background: #11716d; border-radius: 10rem 10rem 1rem 1rem; overflow: hidden; }
 .photo img { display: block; width: 100%; height: auto; padding-top: 1.5rem; }
 
 /* workflow canvas */
-.canvas { padding-block: 3.5rem; background: #e6efee radial-gradient(#b5cac8 1.2px, transparent 1.3px) 0 0 / 22px 22px; }
+.canvas { padding-block: 3.5rem; background: var(--canvas) radial-gradient(var(--dot) 1.2px, transparent 1.3px) 0 0 / 22px 22px; }
 .flow { list-style: none; display: grid; gap: 2.25rem; }
 .node { position: relative; background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 1.25rem; }
 .node h3 { font-size: 1.35rem; margin-bottom: .9rem; }
@@ -84,3 +98,20 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .node ul li { display: flex; align-items: center; gap: .65rem; padding: 0; border: 0; background: none; line-height: 1.3; }
 .node li img { flex: none; width: 1.75rem; height: 1.75rem; object-fit: contain; }
 @media (min-width: 48rem) { .node ul { grid-template-columns: 1fr; } }
+
+/* theme */
+.top-right { display: flex; align-items: center; gap: .5rem; }
+.theme { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; }
+.theme[hidden] { display: none; }
+.theme:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+.theme svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.theme .moon, :root[data-theme="light"] .theme .sun { display: none; }
+:root[data-theme="light"] .theme .moon { display: block; }
+/* light tile keeps dark logos readable */
+:root:not([data-theme="light"]) .node li img { width: 2.1rem; height: 2.1rem; padding: .3rem; background: #f3f7f6; border-radius: .5rem; }
+@media (max-width: 47.99rem) {
+  .name { font-size: .98rem; }
+  .top-right { gap: .25rem; }
+  nav { font-size: .9rem; }
+  nav a { padding-inline: .3rem; }
+}
