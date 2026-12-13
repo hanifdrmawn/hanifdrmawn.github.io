@@ -11,7 +11,7 @@
   <script>
     try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <header class="wrap top">
@@ -94,6 +94,7 @@
   </main>
 
   <footer class="wrap">
+    <p class="copy">&copy; 2027 Hanif Darmawan</p>
     <p class="links">
       <a href="mailto:darmawanhanif.hd@gmail.com">Email</a>
       <a href="https://github.com/hanifdrmawn" target="_blank" rel="noopener">GitHub</a>
@@ -158,6 +159,18 @@
           .catch(function () { status.textContent = "Your message wasn't sent. Please email darmawanhanif.hd@gmail.com instead."; })
           .then(function () { button.disabled = false; button.textContent = "Send message"; });
       });
+    })();
+  </script>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var nodes = document.querySelectorAll(".node");
+      var watch = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("seen"); watch.unobserve(e.target); }
+        });
+      }, { threshold: 0.15 });
+      nodes.forEach(function (n) { n.classList.add("wait"); watch.observe(n); });
     })();
   </script>
 </body>
