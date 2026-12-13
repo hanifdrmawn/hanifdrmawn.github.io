@@ -1,373 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hanif Darmawan</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="stylesheet.css">
-    <link rel="stylesheet" href="responsive.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-    <link rel="icon" type="image/x-icon" href="img/icon.png">
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanif Darmawan: data and AI automation</title>
+  <meta name="description" content="Hanif Darmawan builds data pipelines, machine learning models and AI agent workflows.">
+  <meta property="og:title" content="Hanif Darmawan">
+  <meta property="og:description" content="Data pipelines, machine learning and AI agent workflows.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="navbar" id="navbar">
-            <div class="logo">
-                <a href=""><p><span>Hanif</span> Darmawan</p></a>
-            </div>
-            <div id="menu">
-                <div id="menu-bar" onclick="menuOnClick()">
-                    <div id="bar1" class="bar"></div>
-                    <div id="bar2" class="bar"></div>
-                    <div id="bar3" class="bar"></div>
-                </div>
-                <div class="nav" id="nav">
-                    <ul>
-                        <li onclick="menuOnClick()"><a href="">Home</a></li>
-                        <li onclick="menuOnClick()"><a href="#about">About</a></li>
-                        <li onclick="menuOnClick()"><a href="#project">Project</a></li>
-                        <li onclick="menuOnClick()"><a href="#contact">Contact</a></li>
-                        <!-- <li style="cursor: default;" class="nav-logo">|</li>
-                        <li class="nav-logo"><a href="https://www.instagram.com/hanifdrmawn/" target="_blank"><i class="fa fa-instagram" style="font-size: 20px;"></i></a></li>
-                        <li class="nav-logo"><a href="https://www.linkedin.com/in/hanifdrmawn/" target="_blank"><i class="fa fa-linkedin" style="font-size: 20px;"></i></a></li> -->
-                    </ul>
-                </div>
-            </div>
-            <div class="menu-bg" id="menu-bg"></div>
-        </div>
-    </header>
-    <main>
-        <div class="main px-20 max-sm:px-10">
-            <div class="main-text">
-                <p class="main-text-name" id="main-text-name"></p>
-                <h1>I'M A WEB DEVELOPER & DATA ENTHUSIAST</h1>
-                <p class="main-desc">An Undergraduate Informatics Engineering Student at Brawijaya University who likes to explore new things and have taken interest in Front-End Development, Data Analyst, and Machine Learning.</p>
-                <a href="#project" class="main-project">VIEW MY PROJECT</a>
-            </div>
-            <div class="main-img">
-                <img src="img/main.png">
-                <div class="main-img-eclipse"></div>
-            </div>
-        </div>
-    </main>
-    <div class="barrier">
-        <ul>
-            <li>Hanif</li>
-            <li class="star">*</li>
-            <li>Darmawan</li>
-            <li class="star barrier-responsive">*</li>
-            <li class="barrier-responsive">Hanif</li>
-            <li class="star barrier-responsive">*</li>
-            <li class="barrier-responsive">Darmawan</li>
-            <li class="star barrier-responsive">*</li>
-            <li class="barrier-responsive">Hanif</li>
-        </ul>
+  <header class="wrap top">
+    <a class="name" href="#">Hanif Darmawan</a>
+    <nav aria-label="Main">
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <h1>I build data pipelines and AI agents.</h1>
+        <p class="lead">I'm Hanif. I turn raw tables into models, automations and reports that people can act on.</p>
+        <p class="actions">
+          <a class="btn solid" href="mailto:darmawanhanif.hd@gmail.com">Email me</a>
+          <a class="btn" href="https://drive.google.com/file/d/1fYSNqkTcMEXvJPefpP1bNLJ6dZR4VXub/view" target="_blank" rel="noopener">View CV</a>
+        </p>
+      </div>
+      <div class="photo">
+        <img src="assets/hanif.webp" width="408" height="583" alt="Portrait of Hanif Darmawan">
+      </div>
+    </section>
+
+    <section class="canvas" id="skills">
+      <div class="wrap">
+        <h2>Skills, in the order data moves</h2>
+        <ol class="flow">
+          <li class="node">
+            <h3>Query</h3>
+            <ul><li>SQL</li><li>Apache Impala</li><li>MySQL</li><li>Shell scripting</li></ul>
+          </li>
+          <li class="node">
+            <h3>Model</h3>
+            <ul><li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>pandas</li><li>Clustering</li><li>Tabular deep learning</li></ul>
+          </li>
+          <li class="node">
+            <h3>Automate</h3>
+            <ul><li>n8n</li><li>AI agents</li><li>Ollama</li><li>OpenAI API</li><li>Prompt engineering</li><li>RAG</li></ul>
+          </li>
+          <li class="node">
+            <h3>Deliver</h3>
+            <ul><li>Tableau</li><li>REST APIs</li><li>Git</li><li>Docker</li></ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap about" id="about">
+      <h2>About</h2>
+      <div>
+        <p>I studied Informatics Engineering at Brawijaya University. I started out in front-end development, and my work has since moved to data and AI.</p>
+        <p>My research is on retrieval-augmented deep learning for tabular data: helping a model look up similar rows without slowing it down.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have a data problem to solve?</h2>
+      <p><a class="mail" href="mailto:darmawanhanif.hd@gmail.com">darmawanhanif.hd@gmail.com</a></p>
+      <p class="links">
+        <a href="https://github.com/hanifdrmawn" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/hanifdrmawn/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
     </div>
-    <div class="about" id="about">
-        <div class="about-text">
-            <h1><span>About</span> Hanif</h1>
-            <p>Hello, my name is Hanif Darmawan and you can call me Hanif. I am an informatics engineering student at Brawijaya University. I have taken interest in Front-End Development and also Web Developer.</p>
-            <div class="button-cv mt-14">
-                <a href="https://drive.google.com/file/d/1fYSNqkTcMEXvJPefpP1bNLJ6dZR4VXub/view?usp=share_link" target="_blank">View CV</a>
-            </div>
-        </div>
-        <div class="about-img" data-aos="flip-right">
-            <img class="px-20 max-sm:px-1" src="img/about.png">
-        </div>
-    </div>
-    <div class="tools py-12">
-        <div class="tools-text text-center">
-            <h1 class="rounded-full w-[130px] p-1 mx-auto mb-3 text-4xl">Tools</h1>
-            <p class="text-xl mx-6">Here are a few technologies and tools I've been working:</p>
-        </div>
-        <div class="tools-list columns-8 mt-16 mb-4 mx-24 max-xl:columns-4 max-xl:mx-16 max-sm:columns-2 max-sm:mx-10">
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Java.png">
-                <p class="text-center mt-2">Java</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Python.png">
-                <p class="text-center mt-2">Python</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/MySQL.png">
-                <p class="text-center mt-2">MySQL</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/HTML.png">
-                <p class="text-center mt-2">HTML</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/CSS.png">
-                <p class="text-center mt-2">CSS</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/JavaScript.png">
-                <p class="text-center mt-2">JavaScript</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Kotlin.png">
-                <p class="text-center mt-2">Kotlin</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/PHP.png">
-                <p class="text-center mt-2">PHP</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/React.png">
-                <p class="text-center mt-2">React</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Jetpack compose.png">
-                <p class="text-center mt-2">Compose</p>
-            </div>
-                        <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Figma.png">
-                <p class="text-center mt-2">Figma</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Excel.png">
-                <p class="text-center mt-2">Excel</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Git.png">
-                <p class="text-center mt-2">Git</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Notion.png">
-                <p class="text-center mt-2">Notion</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Looker Studio.png">
-                <p class="text-center mt-2">Looker Studio</p>
-            </div>
-            <div class="list-box break-inside-avoid mb-10">
-                <img class="rounded w-20 mx-auto" src="img/Logo/Tailwind.png">
-                <p class="text-center mt-2">Tailwind CSS</p>
-            </div>
-        </div>
-    </div>
-    <div class="project" id="project">
-        <h1>Project</h1>
-        <div class="project-list-box">
-            <div class="project-box fade">
-                <img src="img/jouwas.png">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Jouwas</h2>
-                    <p class="project-description">Website for travel and food recommendations, as well as restaurant reservations.</p>
-                    <a href="https://meterai07.github.io/jouwas/" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad1">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad1)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://meterai07.github.io/jouwas/" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/fest-porto.png">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Festifora Portofolio</h2>
-                    <p class="project-description">Festifora is a workshop, and the final task is creating a website portfolio with HTML and CSS.</p>
-                    <a href="https://hanifdrmawn.github.io/festifora-portofolio/" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad2">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad2)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://hanifdrmawn.github.io/festifora-portofolio/" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/sampah.png">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Waste Bank Service</h2>
-                    <p class="project-description">Provides details on the nearest landfill, including location features, garbage collection schedules, disposal information, and the latest waste prices.</p>
-                    <a onclick="project_alert()" class="btn">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad3">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad3)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a onclick="project_alert()" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/brawijayaLeague.jpg">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Brawijaya League</h2>
-                    <p class="project-description">A football competition website utilizing HTML, CSS, JavaScript, and Laravel technologies, featuring admin and user roles.</p>
-                    <a href="https://github.com/hanifdrmawn/BrawijayaLeague" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad4">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad4)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://github.com/hanifdrmawn/BrawijayaLeague" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/jayaMandiri.png">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Jaya Mandiri</h2>
-                    <p class="project-description">A promotional website for an automatic gate system in Malang City.</p>
-                    <a href="https://hanifdrmawn.github.io/Jaya-Mandiri/" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad5">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad5)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://hanifdrmawn.github.io/Jaya-Mandiri/" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/pesen.in.jpg">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Pesen.in</h2>
-                    <p class="project-description">Food and beverage ordering application for the Filkom cafeteria based on Android using Jetpack Compose technology and Firebase.</p>
-                    <a href="https://github.com/hanifdrmawn/pesen.in" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad6">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad6)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://github.com/hanifdrmawn/pesen.in" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/psd.png">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Annual Income</h2>
-                    <p class="project-description">Visualization using Streamlit of annual income and expenditure data on each feature and applying filters to the visualization data.</p>
-                    <a href="https://github.com/hanifdrmawn/Annual-Income" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad7">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad7)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://github.com/hanifdrmawn/Annual-Income" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <div class="project-box fade">
-                <img src="img/scopusPublication.jpg">
-                <div class="project-box-detail">
-                    <h2 class="project-title">Clustering Scopus Publication</h2>
-                    <p class="project-description">Clustering Scopus Publication Reference Data of Brawijaya University Using K-Means Method.</p>
-                    <a href="https://github.com/hanifdrmawn/clustering-publikasi-scopus" class="btn" target="_blank">
-                        <svg width="277" height="62">
-                            <defs>
-                                <linearGradient id="grad8">
-                                    <stop offset="0%" stop-color="#22A39F"/>
-                                    <stop offset="100%" stop-color="#8758FF" />
-                                </linearGradient>
-                            </defs>
-                            <rect x="5" y="5" rx="25" fill="none" stroke="url(#grad8)" width="266" height="50"></rect>
-                        </svg>
-                        <span>Lihat Detail</span>
-                    </a>
-                    <a href="https://github.com/hanifdrmawn/clustering-publikasi-scopus" class="btn-mini" target="_blank">
-                        <p>Lihat Detail</p>
-                    </a>
-                </div>
-            </div>
-            <a class="prev" onclick="plusSlides(-1)">❮</a>
-            <a class="next" onclick="plusSlides(1)">❯</a>
-        </div>
-        <div class="project-button" data-aos="zoom-in-up">
-            <a href="Project/index.html">
-                <button class="button-project" type="button">
-                    VIEW MORE
-                </button>
-            </a>
-        </div>
-    </div>
-    <div class="contact" id="contact">
-        <div data-aos="fade-up" data-aos-duration="1000">
-            <h1>Contact</h1>
-            <p class="contanct-desc px-3">Please feel free to contact me if you need any further information.</p>
-            <div class="contact-sosmed">
-                <div class="gmail">
-                    <a href="mailto:darmawanhanif.hd@gmail.com">
-                        <button class="button-gmail" type="button">
-                            <i class="fa fa-envelope"> <span style="font-family: 'Poppins'">Gmail</span></i>
-                        </button>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <footer>
-        <p>&#169; 2023 <span class="footer-responsive">Hanif Darmawan</span></p>
-        <div class="footer-sosmed">
-            <a href="https://github.com/hanifdrmawn" target="_blank"><i class="fa fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/hanifdrmawn/" target="_blank"><i class="fa fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/hanifdrmawn/" target="_blank"><i class="fa fa-instagram"></i></a>
-            <a href="https://www.facebook.com/hanifdrmawn/" target="_blank"><i class="fa fa-facebook"></i></a>
-        </div>
-    </footer>
-    <script src="script.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
+  </footer>
 </body>
 </html>
