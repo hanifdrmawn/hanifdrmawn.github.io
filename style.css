@@ -143,3 +143,11 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .status:empty { display: none; }
 #contact { scroll-margin-top: 1rem; }
 @media (min-width: 48rem) { .contact { grid-template-columns: 1fr 2fr; } }
+
+/* small screens: header stays on one line, dots sit on the wire, footer is links only */
+*::before, *::after { box-sizing: border-box; }
+.top { flex-wrap: nowrap; }
+.name { white-space: nowrap; }
+footer { justify-content: center; }
+@media (max-width: 30rem) { .name .rest { display: none; } }
+@media (max-width: 18.5rem) { nav { font-size: .8rem; } nav a { padding-inline: .2rem; } .theme { width: 2.2rem; height: 2.2rem; } }
