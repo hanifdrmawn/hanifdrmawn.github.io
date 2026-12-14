@@ -11,7 +11,7 @@
   <script>
     try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
   <header class="wrap top">
@@ -62,7 +62,11 @@
           </li>
           <li class="node">
             <h3>Deliver</h3>
-            <ul><li><img src="assets/logo/tableau.svg" alt="" width="28" height="28">Tableau</li><li><img src="assets/logo/rest-apis.svg" alt="" width="28" height="28">REST APIs</li><li><img src="assets/logo/git.svg" alt="" width="28" height="28">Git</li><li><img src="assets/logo/docker.svg" alt="" width="28" height="28">Docker</li></ul>
+            <ul><li><img src="assets/logo/tableau.svg" alt="" width="28" height="28">Tableau</li><li><img src="assets/logo/looker.svg" alt="" width="28" height="28">Looker Studio</li><li><img src="assets/logo/rest-apis.svg" alt="" width="28" height="28">REST APIs</li><li><img src="assets/logo/git.svg" alt="" width="28" height="28">Git</li><li><img src="assets/logo/docker.svg" alt="" width="28" height="28">Docker</li></ul>
+          </li>
+          <li class="node">
+            <h3>Build</h3>
+            <ul><li><img src="assets/logo/javascript.svg" alt="" width="28" height="28">JavaScript</li><li><img src="assets/logo/react.svg" alt="" width="28" height="28">React</li><li><img src="assets/logo/nodejs.svg" alt="" width="28" height="28">Node.js</li></ul>
           </li>
         </ol>
       </div>
@@ -71,7 +75,16 @@
     <section class="wrap about" id="about">
       <h2>About</h2>
       <div>
-        <p>I'm an Informatics Engineering graduate from Brawijaya University. I now work in data, AI and automation.</p>
+        <p>I'm an Informatics Engineering graduate from Brawijaya University, working in data, AI and automation. I started in web development, so I can build the automation and also the screen people use it from.</p>
+        <p>What I like most is taking a task someone repeats every day and making it run by itself.</p>
+        <h3>What I can build</h3>
+        <ul class="can">
+          <li><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg><div><h4>Chatbots that answer from your data</h4><p>AI agents in n8n that read a question, pick the right tables and columns, compare the numbers and reply in plain language.</p></div></li>
+          <li><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2" /> <path d="M7 11v4a2 2 0 0 0 2 2h4" /> <rect width="8" height="8" x="13" y="13" rx="2" /></svg><div><h4>Automated reports and alerts</h4><p>Scheduled SQL and shell scripts that collect the numbers, check the data is complete and send the summary on their own.</p></div></li>
+          <li><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg><div><h4>AI summaries of documents and charts</h4><p>Workflows that turn PDFs and chart images into a summary, insights and recommendations.</p></div></li>
+          <li><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg><div><h4>Models and dashboards</h4><p>Machine learning on tabular data with Python and PyTorch, and visualisations in Tableau or Streamlit.</p></div></li>
+          <li><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg><div><h4>Websites and web apps</h4><p>Front-end and back-end work in JavaScript with React and Node.js, connected through REST APIs.</p></div></li>
+        </ul>
       </div>
     </section>
 
@@ -96,9 +109,9 @@
   <footer class="wrap">
     <p class="copy">&copy; 2027 Hanif Darmawan</p>
     <p class="links">
-      <a href="mailto:darmawanhanif.hd@gmail.com">Email</a>
-      <a href="https://github.com/hanifdrmawn" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/hanifdrmawn/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="mail" href="mailto:darmawanhanif.hd@gmail.com" aria-label="Email" title="Email"><svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg></a>
+      <a class="github" href="https://github.com/hanifdrmawn" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a class="linkedin" href="https://www.linkedin.com/in/hanifdrmawn/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="solid" viewBox="0 0 128 128" aria-hidden="true"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></svg></a>
     </p>
   </footer>
   <script>
