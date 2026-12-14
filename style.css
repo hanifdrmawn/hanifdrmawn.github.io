@@ -204,3 +204,17 @@ footer { padding-block: 1.25rem 2rem; }
 .node:nth-child(5)::before { animation-delay: 1.2s; }
 @media (prefers-reduced-motion: no-preference) { .node:nth-child(5) { transition-delay: .48s; } }
 @media (min-width: 68rem) { .node { padding-inline: 1rem; } .node + .node::before { width: 1.5rem; } }
+
+/* wide screens: more room, abilities as cards */
+@media (min-width: 68rem) {
+  .wrap { width: min(100% - 4rem, 80rem); }
+  .flow { --gap: clamp(1.25rem, 8vw - 4.5rem, 2.75rem); gap: var(--gap); }
+  .node + .node::before { width: var(--gap); }
+  .about { grid-template-columns: 1fr; }
+  .about > div > p { max-width: 46rem; }
+  .about h3 { margin: 2.5rem 0 1.25rem; }
+  .can { max-width: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.25rem; }
+  .can li { grid-column: span 2; flex-direction: column; align-items: flex-start; padding: 1.4rem; background: var(--card); border: 1px solid var(--line); border-radius: 1rem; }
+  .can li:last-child { border-bottom: 1px solid var(--line); }
+  .can li:nth-child(n+4) { grid-column: span 3; }
+}
