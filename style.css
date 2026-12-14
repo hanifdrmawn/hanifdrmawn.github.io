@@ -261,3 +261,13 @@ html:has(.resume[open]) { overflow: hidden; }
 .sheet .certs span:last-child { white-space: nowrap; color: var(--soft); }
 @media (max-width: 30rem) { .sheet dl { grid-template-columns: 1fr; gap: 0; } .sheet dd { margin-bottom: .5rem; } }
 @media (max-width: 22rem) { .sheet .reach { gap: .6rem; font-size: .875rem; } }
+
+/* tablets: use the full width, abilities as two columns of cards */
+@media (min-width: 40rem) and (max-width: 67.99rem) {
+  .about p { max-width: none; }
+  .about h3 { margin-bottom: 1.25rem; }
+  .about .can p { text-align: left; }
+  .can { max-width: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .can li { flex-direction: column; align-items: flex-start; padding: 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 1rem; }
+  .can li:last-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
+}
