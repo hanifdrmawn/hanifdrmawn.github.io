@@ -223,8 +223,38 @@
     </dialog>
 <script>
   const resume = document.getElementById('resume');
-  document.querySelector('.open-resume').addEventListener('click', () => { resume.showModal(); resume.scrollTop = 0; });
-  resume.addEventListener('click', e => { if (e.target === resume) resume.close(); });
+  const opener = document.querySelector('.open-resume');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let closing = false;
+
+  // grows out of the button, or shrinks back into it
+  function morph(out) {
+    const b = opener.getBoundingClientRect(), r = resume.getBoundingClientRect();
+    const small = {
+      transform: `translate(${b.left + b.width / 2 - r.left - r.width / 2}px, ${b.top + b.height / 2 - r.top - r.height / 2}px) scale(${b.width / r.width}, ${b.height / r.height})`,
+      opacity: 0.2
+    };
+    const full = { transform: 'none', opacity: 1 };
+    const timing = { duration: out ? 300 : 420, easing: 'cubic-bezier(.22,.8,.24,1)', fill: out ? 'forwards' : 'none' };
+    try { resume.animate({ opacity: out ? [1, 0] : [0, 1] }, { ...timing, pseudoElement: '::backdrop' }); } catch (e) {}
+    return resume.animate(out ? [full, small] : [small, full], timing);
+  }
+
+  function closeResume() {
+    if (closing) return;
+    if (calm.matches || !resume.animate) return resume.close();
+    closing = true;
+    const a = morph(true);
+    a.onfinish = () => { resume.close(); resume.getAnimations({ subtree: true }).forEach(x => x.cancel()); closing = false; };
+  }
+
+  opener.addEventListener('click', () => {
+    resume.showModal(); resume.scrollTop = 0;
+    if (!calm.matches && resume.animate) morph(false);
+  });
+  resume.querySelector('.close').addEventListener('click', e => { e.preventDefault(); closeResume(); });
+  resume.addEventListener('cancel', e => { e.preventDefault(); closeResume(); });
+  resume.addEventListener('click', e => { if (e.target === resume) closeResume(); });
 </script>
 </body>
 </html>
