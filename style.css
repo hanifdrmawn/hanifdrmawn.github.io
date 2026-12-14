@@ -228,3 +228,36 @@ footer { padding-block: 1.25rem 2rem; }
   .contact label:nth-of-type(3), .contact .status { grid-column: 1 / -1; }
   .send { grid-column: 2; justify-self: end; width: auto; min-width: 14rem; }
 }
+
+/* descriptions */
+@media (min-width: 48rem) { .about p, .can p { text-align: justify; } }
+
+/* resume pop-up */
+button.open-resume { font: inherit; font-weight: 600; cursor: pointer; background: transparent; color: var(--ink); }
+button.open-resume:hover { background: var(--teal); color: var(--paper); }
+html:has(.resume[open]) { overflow: hidden; }
+.resume { width: min(100% - 1.5rem, 50rem); max-height: 92dvh; margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 1rem; background: var(--paper); color: var(--ink); overscroll-behavior: contain; }
+.resume::backdrop { background: rgb(4 12 14 / .75); }
+.resume form { position: sticky; top: 0; height: 0; z-index: 1; }
+.resume .close { position: absolute; top: .75rem; right: .75rem; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.sheet { padding: 1.75rem clamp(1.1rem, 5vw, 2.5rem) 2rem; font-size: .95rem; line-height: 1.6; }
+.sheet h2 { font-size: 1.9rem; margin: 0; padding-right: 3rem; }
+.sheet .role { color: var(--teal); font-weight: 600; margin: 0; }
+.sheet .reach { display: flex; flex-wrap: nowrap; gap: clamp(.75rem, 3vw, 1.5rem); margin: .25rem 0 0; white-space: nowrap; }
+.sheet .reach a { color: var(--ink); padding-block: .35rem; }
+.sheet h3 { font-size: 1.15rem; color: var(--teal); border-bottom: 1px solid var(--line); padding-bottom: .2rem; margin: 1.5rem 0 .75rem; }
+.sheet h4 { font: 700 1rem/1.4 Heading, system-ui, sans-serif; margin: 0; }
+.sheet .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 1rem; }
+.sheet .row span, .sheet .org { color: var(--soft); }
+.sheet p { margin: 0 0 .5rem; }
+.sheet .org { margin: 0; }
+.sheet .job { margin-bottom: .9rem; }
+.sheet ul { padding-left: 1.1rem; margin: .2rem 0 0; }
+@media (min-width: 48rem) { .sheet .part > p, .sheet li { text-align: justify; } }
+.sheet dl { display: grid; grid-template-columns: 9rem 1fr; gap: .25rem .75rem; margin: 0; }
+.sheet dt { font-weight: 700; } .sheet dd { margin: 0; }
+.sheet .certs { list-style: none; padding: 0; }
+.sheet .certs li { display: flex; justify-content: space-between; gap: 1rem; text-align: left; }
+.sheet .certs span:last-child { white-space: nowrap; color: var(--soft); }
+@media (max-width: 30rem) { .sheet dl { grid-template-columns: 1fr; gap: 0; } .sheet dd { margin-bottom: .5rem; } }
+@media (max-width: 22rem) { .sheet .reach { gap: .6rem; font-size: .875rem; } }

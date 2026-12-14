@@ -11,7 +11,7 @@
   <script>
     try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
   <header class="wrap top">
@@ -36,7 +36,7 @@
         <p class="lead">I'm Hanif. I turn raw tables into models, automations and reports that people can act on.</p>
         <p class="actions">
           <a class="btn solid" href="#contact">Message me</a>
-          <a class="btn" href="https://drive.google.com/file/d/1fYSNqkTcMEXvJPefpP1bNLJ6dZR4VXub/view" target="_blank" rel="noopener">View CV</a>
+          <button type="button" class="btn open-resume">View resume</button>
         </p>
       </div>
       <div class="photo">
@@ -50,7 +50,7 @@
         <ol class="flow">
           <li class="node">
             <h3>Query</h3>
-            <ul><li><img src="assets/logo/sql.svg" alt="" width="28" height="28">SQL</li><li><img src="assets/logo/apache-impala.svg" alt="" width="28" height="28">Apache Impala</li><li><img src="assets/logo/mysql.svg" alt="" width="28" height="28">MySQL</li><li><img src="assets/logo/shell-scripting.svg" alt="" width="28" height="28">Shell scripting</li></ul>
+            <ul><li><img src="assets/logo/sql.svg" alt="" width="28" height="28">SQL</li><li><img src="assets/logo/apache-impala.svg" alt="" width="28" height="28">Apache Impala</li><li><img src="assets/logo/mysql.svg" alt="" width="28" height="28">MySQL</li><li><img src="assets/logo/shell-scripting.svg" alt="" width="28" height="28">Shell scripting</li><li><img src="assets/logo/selenium.svg" alt="" width="28" height="28">Selenium</li></ul>
           </li>
           <li class="node">
             <h3>Model</h3>
@@ -62,7 +62,7 @@
           </li>
           <li class="node">
             <h3>Deliver</h3>
-            <ul><li><img src="assets/logo/tableau.svg" alt="" width="28" height="28">Tableau</li><li><img src="assets/logo/looker.svg" alt="" width="28" height="28">Looker Studio</li><li><img src="assets/logo/rest-apis.svg" alt="" width="28" height="28">REST APIs</li><li><img src="assets/logo/git.svg" alt="" width="28" height="28">Git</li><li><img src="assets/logo/docker.svg" alt="" width="28" height="28">Docker</li></ul>
+            <ul><li><img src="assets/logo/tableau.svg" alt="" width="28" height="28">Tableau</li><li><img src="assets/logo/looker.svg" alt="" width="28" height="28">Looker Studio</li><li><img src="assets/logo/grafana.svg" alt="" width="28" height="28">Grafana</li><li><img src="assets/logo/rest-apis.svg" alt="" width="28" height="28">REST APIs</li><li><img src="assets/logo/git.svg" alt="" width="28" height="28">Git</li><li><img src="assets/logo/docker.svg" alt="" width="28" height="28">Docker</li></ul>
           </li>
           <li class="node">
             <h3>Build</h3>
@@ -186,5 +186,45 @@
       nodes.forEach(function (n) { n.classList.add("wait"); watch.observe(n); });
     })();
   </script>
+<dialog class="resume" id="resume" aria-labelledby="resume-name">
+      <form method="dialog"><button class="close" aria-label="Close resume">&times;</button></form>
+      <div class="sheet">
+        <h2 id="resume-name">Hanif Darmawan</h2>
+        <p class="role">Data, AI and Automation</p>
+        <p class="reach"><a href="mailto:darmawanhanif.hd@gmail.com">Email</a><a href="https://www.linkedin.com/in/hanifdrmawn/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/hanifdrmawn" target="_blank" rel="noopener">GitHub</a><a href="https://hanifdrmawn.github.io">Portfolio</a></p>
+<div class="part"><h3>Summary</h3>
+<p>Informatics Engineering graduate (GPA 3.91) working in data, AI and automation at PT Bank Mandiri (Persero) Tbk since July 2025. I build shell and SQL pipelines that collect, check and send business reports on schedule, scrapers that gather data from websites and APIs, and AI chatbots and n8n workflows that let people get answers from data without writing queries.</p>
+<p>My background spans machine learning on tabular data and web development with JavaScript, React and Node.js, so I can take a problem from raw data to something people actually use. I enjoy finding manual, repetitive work and making it run reliably by itself.</p>
+</div>
+<div class="part"><h3>Experience</h3>
+<div class="job"><div class="row"><h4>Data, AI and Automation</h4><span>Jul 2025 – Present</span></div><p class="org">PT Bank Mandiri (Persero) Tbk</p><ul><li>Write shell scripts that run daily business reporting end to end: query Apache Impala, calculate daily, month-to-date and cumulative figures with growth, format the message and send it through an API.</li><li>Keep those scripts dependable with logging for every query, checks for errors and empty results, and a preview mode before anything is sent.</li><li>Check data completeness and anomalies, and monitor data and processes with Grafana.</li><li>Scrape data from websites with Selenium and collect it from APIs.</li><li>Build AI chatbots in n8n that answer questions about business data in plain language.</li><li>Create n8n workflows that turn PDF reports and chart images into summaries, insights and recommendations.</li></ul></div>
+<div class="job"><div class="row"><h4>IT and Data Science Developer Intern (MSIB Batch 6)</h4><span>Feb – Jun 2024</span></div><p class="org">PT United Tractors Tbk, Jakarta</p><ul><li>Built an employee profile website with Looker Studio visualisation for a division.</li><li>Cleaned and related 1,500+ rows of employee data and loaded it into SQL as the source for the website and dashboard.</li><li>Applied machine learning to work experience data to support manpower planning.</li></ul></div>
+<div class="job"><div class="row"><h4>Laboratory Teaching Assistant, Object-Oriented Programming</h4><span>Feb – Jun 2023</span></div><p class="org">Brawijaya University</p><ul><li>Supported 32 students in Java, delivered syllabus material and ran weekly assessments.</li></ul></div>
+</div>
+<div class="part"><h3>Projects</h3>
+<div class="job"><div class="row"><h4>Automated daily monitoring pipeline</h4></div><p class="org">Shell scripting, SQL, Apache Impala, REST API</p><ul><li>Combines multiple queries into ready-to-read report messages that are sent without manual work.</li><li>Splits large queries to work within database client limits and writes a dated log for troubleshooting.</li></ul></div>
+<div class="job"><div class="row"><h4>AI assistant for business reports</h4></div><p class="org">n8n, AI agents, LLM, SQL</p><ul><li>Answers questions in the user's language using only the supplied data, and compares figures on request.</li></ul></div>
+<div class="job"><div class="row"><h4>FTabR: faster retrieval-augmented deep learning for tabular data</h4></div><p class="org">Python, PyTorch, scikit-learn</p><ul><li>My faster variant of TabR for classification and regression on tabular data.</li><li>Adds a K-Means pre-clustering stage so that retrieval searches only similar rows, which cuts inference time significantly with a small trade-off in predictive performance.</li></ul></div>
+</div>
+<div class="part"><h3>Education</h3>
+<div class="job"><div class="row"><h4>Bachelor of Informatics Engineering</h4><span>Aug 2021 – Jan 2025</span></div><p class="org">Faculty of Computer Science, Brawijaya University, Malang</p><ul><li>GPA 3.91 / 4.00</li></ul></div>
+</div>
+<div class="part"><h3>Leadership and achievements</h3>
+<div class="job"><div class="row"><h4>Deputy Chief Executive, Filkom Mengajar</h4><span>Jun – Oct 2022</span></div><ul><li>Led 50 committee members and volunteers to deliver a tourism website, a digital payment system and creator training for a village.</li></ul></div>
+<div class="job"><div class="row"><h4>Finalist, PKM-VGK, PIMNAS</h4><span>2023</span></div><ul><li>Green Smart Building concept using IoT and AI, funded by the Directorate General of Higher Education.</li></ul></div>
+</div>
+<div class="part"><h3>Skills</h3>
+<dl><dt>Data</dt><dd>SQL, Apache Impala, MySQL, Selenium, Grafana, Tableau, Looker Studio</dd><dt>AI and automation</dt><dd>Shell scripting, n8n, AI agents, Ollama, OpenAI API, Prompt engineering, RAG</dd><dt>Modelling</dt><dd>Python, PyTorch, scikit-learn, pandas, Clustering, Tabular deep learning</dd><dt>Web and tools</dt><dd>JavaScript, React, Node.js, REST APIs, Git, Docker</dd><dt>Languages</dt><dd>Indonesian (native), English (professional)</dd></dl>
+</div>
+<div class="part"><h3>Certifications</h3>
+<ul class="certs"><li><span>AWS Academy Graduate, Data Engineering</span><span>Jul 2024</span></li><li><span>Belajar Dasar AI</span><span>Oct 2024</span></li><li><span>Intro to Data Analytics, RevoU</span><span>Mar 2023</span></li><li><span>Data Science (DSF 11), dibimbing.id</span><span>Jan 2023</span></li></ul>
+</div>
+      </div>
+    </dialog>
+<script>
+  const resume = document.getElementById('resume');
+  document.querySelector('.open-resume').addEventListener('click', () => { resume.showModal(); resume.scrollTop = 0; });
+  resume.addEventListener('click', e => { if (e.target === resume) resume.close(); });
+</script>
 </body>
 </html>
